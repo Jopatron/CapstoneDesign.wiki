@@ -1,0 +1,1 @@
+This page stores any communication between the client and us.
