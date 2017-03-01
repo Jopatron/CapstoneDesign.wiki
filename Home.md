@@ -1,5 +1,4 @@
 ### Client Emails
 
-nicolewedertz@kw.com
-
+nicolewedertz@kw.com  
 tdye@kw.com
