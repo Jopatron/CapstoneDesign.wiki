@@ -1,1 +1,3 @@
-Welcome to the CapstoneDesign wiki!
+### Client Emails
+nicolewedertz@kw.com
+tdye@kw.com
