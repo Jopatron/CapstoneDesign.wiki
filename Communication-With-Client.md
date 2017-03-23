@@ -8,3 +8,10 @@ For login purposes, we would like to have it be in an email/password format. As 
 
 > Hi Patrick!
 Thank you for working with us on this project! We are excited! Yes email and password and next steps and action items are pretty much the same thing...either one works.
+
+# 3/22 Email From Nicole
+> Hey Patrick!
+Sorry for the delay! I have attached the broker requirements checklist. Admin need to have access to add information to existing files, but should not have the ability to add or delete agents. Archiving mass emails would be helpful.
+We love the title...so KW!!
+
+Thank you, we are getting more and more excited!!!
