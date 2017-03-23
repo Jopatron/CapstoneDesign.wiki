@@ -14,4 +14,4 @@ Thank you for working with us on this project! We are excited! Yes email and pas
 Sorry for the delay! I have attached the broker requirements checklist. Admin need to have access to add information to existing files, but should not have the ability to add or delete agents. Archiving mass emails would be helpful.
 We love the title...so KW!!
 
-Thank you, we are getting more and more excited!!!
+> Thank you, we are getting more and more excited!!!
