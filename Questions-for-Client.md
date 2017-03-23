@@ -1,7 +1,8 @@
 Any questions we need the client to answer can go here.
 
 3/11/2017:
-Need a list of New Broker requirements.
+[ ] Need a list of New Broker requirements.
+
 
 3/11/2017
 Should an administrator be able to do everything a staff member does? Or should they only manage other staff members? 
