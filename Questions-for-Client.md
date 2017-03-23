@@ -2,7 +2,7 @@ Any questions we need the client to answer can go here.
 
 3/11/2017:
 - [x] Need a list of New Broker requirements.  
-Uploaded `New Agent Orientation Checklist..docx` to the project
+    - Uploaded `New Agent Orientation Checklist..docx` to the project
 
 
 3/11/2017
