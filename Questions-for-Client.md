@@ -12,3 +12,7 @@ Any questions we need the client to answer can go here.
 - 3/11/2017
   - [X] Do Mass Email Messages need to be archived?
     - Archiving mass emails would be helpful.
+
+- 4/3/2017
+    - [ ] Is there a local email server that is used for internal emails?
+        - if so...who can we talk to about getting access to it in order to test sending emails?
