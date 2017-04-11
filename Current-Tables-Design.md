@@ -1,14 +1,9 @@
-# Staff
-- Password
-- Create()
-- Update()
-- Delete()
 
 # Person
 - Firstname <String>
 - LastName <String>
 - Email <String>
-- Notifications <Bool>
+- EmailNotifications <Bool>
 - Create()
 
 # Broker
@@ -49,3 +44,4 @@
 
 # StaffProfile
 - User <StaffUser>
+- Role <String>
