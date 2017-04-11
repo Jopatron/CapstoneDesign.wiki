@@ -8,7 +8,7 @@
 
 # Broker
 - Interactions List<Interaction>
-- ActionItems List<ActionItem>
+- Tasks List<Task>
 - Type <String>
 - Create()
 - Update()
@@ -20,7 +20,7 @@
 - Update()
 - Delete()
 
-# ActionItem
+# Task
 - Description <String>
 - Created <DateTime>
 - BrokerID <Broker>
@@ -34,7 +34,7 @@
 - Notes <String>
 - CreatedBy <StaffProfile>
 - BrokerID <Broker>
-- ActionItem <ActionItem>
+- Task <Task>
 - Create()
 - Update()
 - Delete()
