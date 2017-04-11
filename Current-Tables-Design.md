@@ -8,7 +8,6 @@
 
 # Broker
 - Interactions List<Interaction>
-- Tasks List<Task>
 - Type <String>
 - Create()
 - Update()
